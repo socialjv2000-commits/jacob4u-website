@@ -1,0 +1,11 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OmniStudio sign-in</title>
+<p style="font:16px system-ui;margin:40px">Returning to OmniStudio on this computer&hellip;</p>
+<script>
+// OmniStudio runs only on its owner's own computer. Platforms that accept only https return addresses send the
+// sign-in answer here, and this page hands it straight on to OmniStudio on the same computer. Nothing is stored.
+location.replace("http://localhost:8000/oauth/callback" + location.search);
+</script>
